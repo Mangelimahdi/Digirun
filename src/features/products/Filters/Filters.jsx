@@ -12,7 +12,7 @@ import BackgroundOverlay from '../../../components/common/BackgroundOverlay';
 const Filters = ({ isOpen, onClose }) => {
     return (
         <>
-            <div className={clsx('fixed bottom-0 left-0 overflow-y-auto h-[50vh] right-0 w-full z-50 lg:translate-y-0 transition-all duration-300 lg:sticky lg:h-fit lg:flex flex-col gap-y-6 py-6 px-4 bg-white shadow-sm dark:bg-dark-100 rounded-lg lg:w-1/4',
+            <div className={clsx('fixed bottom-0 left-0 overflow-y-auto h-[50vh] right-0 w-full z-70 lg:z-50 lg:translate-y-0 transition-all duration-300 lg:sticky lg:h-fit lg:flex flex-col gap-y-6 py-6 px-4 bg-white shadow-sm dark:bg-dark-100 rounded-lg lg:w-1/4',
                 isOpen ? "translate-y-0" : "translate-y-full"
             )}>
                 <div className='mb-6 lg:hidden'>

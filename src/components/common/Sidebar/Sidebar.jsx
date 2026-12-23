@@ -13,7 +13,7 @@ const Sidebar = ({ isOpen, onClose, children }) => {
     }, [location.pathname, onClose])
 
     return (
-        <aside className={clsx("fixed z-50 w-54 h-screen right-0 bg-white dark:bg-dark-100 px-4 pt-4 !transition-all !duration-300 md:hidden",
+        <aside className={clsx("fixed z-70 w-54 h-screen right-0 bg-white dark:bg-dark-100 px-4 pt-4 !transition-all !duration-300 md:hidden",
             isOpen ? "translate-x-0 opacity-100 visible" : 'translate-x-full opacity-0 invisible'
         )}>
             <SidebarHeader onClose={onClose} />
