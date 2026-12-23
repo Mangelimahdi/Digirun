@@ -7,7 +7,7 @@ const Mobile = ({ isOpen, onClose }) => {
     return (
         <>
             <div className={clsx(
-                'md:hidden bg-white dark:bg-dark-100 transition-all overflow-y-auto duration-300 rounded-t-2xl p-4 shadow-sm fixed bottom-0 right-0 left-0 w-full z-50',
+                'md:hidden bg-white dark:bg-dark-100 transition-all overflow-y-auto duration-300 rounded-t-2xl p-4 shadow-sm fixed bottom-0 right-0 left-0 w-full z-70 lg:z-50 ',
                 isOpen ? "translate-y-0" : 'translate-y-full'
             )}>
                 <span className='block h-0.5 w-1/2 mx-auto bg-gray-300 dark:bg-gray-300 rounded-full'></span>
